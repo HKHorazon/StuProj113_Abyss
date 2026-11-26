@@ -1,0 +1,58 @@
+# ===== Unity（專案位於 Abyss/）=====
+/Abyss/[Ll]ibrary/
+/Abyss/[Tt]emp/
+/Abyss/[Oo]bj/
+/Abyss/[Bb]uild/
+/Abyss/[Bb]uilds/
+/Abyss/[Ll]ogs/
+/Abyss/[Uu]ser[Ss]ettings/
+/Abyss/[Mm]emoryCaptures/
+/Abyss/[Rr]ecordings/
+
+# meta 檔只有在對應資產也被忽略時才忽略
+!/Abyss/[Aa]ssets/**/*.meta
+
+/Abyss/[Aa]ssets/AssetStoreTools*
+/Abyss/[Aa]ssets/Plugins/Editor/JetBrains*
+/Abyss/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/Abyss/[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# IDE 與 Unity 自動產生的檔案
+.vs/
+.idea/
+.vscode/
+.gradle/
+.consulo/
+ExportedObj/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# 建置產物
+sysinfo.txt
+*.apk
+*.aab
+*.app
+*.unitypackage
+*.unitypackage.meta
+crashlytics-build.properties
+
+# ===== 系統 / Office =====
+Thumbs.db
+Desktop.ini
+.DS_Store
+~$*
