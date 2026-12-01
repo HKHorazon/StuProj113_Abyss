@@ -1,0 +1,7 @@
+- [Local preview editable](local-preview-editable.md) — ship/ship-local 統一用 edit_server.py（可改字，serve 整個專案根目錄），別用唯讀 http.server
+- [Export PDF script](export-pdf-script.md) — 出 PDF 用 scripts/export_pdf.py，別用 Microsoft Print to PDF（壞檔）
+- [md middle-file on-demand](md-middle-file-on-demand.md) — work/<Course>/L0X.md 不再常駐，HTML 是唯一正本，只在批量校稿時臨時產生
+- [No CSS-uppercase identifiers](no-css-uppercase-identifiers.md) — 課程 style.css 的 title/name 類 class 不可 text-transform:uppercase，會把 class 名稱大寫弄錯
+- [Preview index on style talk](preview-index-on-style-talk.md) — 建新 skill／課程談到風格，先開 _misc/主題試色/index.html 給使用者看，再討論要不要新風格
+- [Frame term unified](frame-term-unified.md) — frame 一律寫「幀」，每門課第一次提到要順帶講 FPS
+- [Case example rules](case-examples-rules.md) — 案例頁：圖不自己畫、不寫「課堂引用」、不爆雷

@@ -1,0 +1,2 @@
+- [init-hw 先討論批改方式](inithw-discuss-grading-first.md) — 執行 /init-hw 時先和用戶討論測試如何批改
+- [TronClass 匯出已含分數](tronclass-export-has-scores.md) — 作業xlsx 的「作業批改」分頁有最終成績/評語/網址，已批改者沿用跳過

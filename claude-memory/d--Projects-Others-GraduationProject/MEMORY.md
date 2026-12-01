@@ -1,0 +1,4 @@
+- [Railway deploy is CLI, not webhook](railway-deploy-cli-not-webhook.md) — `git push` doesn't deploy; run `railway up --service <svc> --ci`
+- [正式站個資／權限漏洞清單](pending-p0-privacy-fixes.md) — 2026-08 全部結案；學號不遮是裁示不修，別再提
+- [CLAUDE.md 重整裁示](claude-md-restructure-decisions.md) — Railway 為唯一部署現實；規則留 CLAUDE.md、conventions skill 瘦身
+- [要看成果就部署到線上](show-work-on-live-site.md) — 截圖與本機 :5173 他都看不清／不方便，前端改動直接 `/ship` 給他看

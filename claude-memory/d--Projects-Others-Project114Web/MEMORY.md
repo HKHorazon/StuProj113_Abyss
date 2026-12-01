@@ -1,0 +1,1 @@
+- [Poster Spec](poster-spec.md) — 海報輸出規格：高120cm×寬90cm、300dpi（14173×10630px）

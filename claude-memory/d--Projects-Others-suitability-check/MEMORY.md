@@ -1,0 +1,2 @@
+- [No invented content rule](feedback_no_invented_content.md) — 適性檢核產出必須有來源資料或使用者確認，禁止自行補寫
+- [Title strict match](feedback_title_strict_match.md) — 5-2 業界經歷職稱欄必須等於證明書「工作職稱」欄，不可拿「工作內容描述」中的角色當職稱
