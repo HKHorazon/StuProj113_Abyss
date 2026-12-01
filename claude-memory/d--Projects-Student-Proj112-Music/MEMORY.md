@@ -1,4 +1,0 @@
-- [Project overview](project-overview.md) — 夢中課室節奏遊戲，資料夾結構與最新 Unity 版本位置
-- [歌曲編號](song-numbering.md) — 歌 1–4 對照，歌與關卡對應待定
-- [Unity 試玩技巧](unity-playtest-tips.md) — autoPlay、結算預覽選單、背景不更新時用 playmode_step 截圖
-- [git push 認證](git-push-auth.md) — GCM 已存 HKHorazon，push 可直接做；失敗時請使用者重跑 github login

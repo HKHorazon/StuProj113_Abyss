@@ -1,2 +1,0 @@
-- [MetaMorph 專案概要](project-dlike-overview.md) — ARPG 單機商業、Unity 2D、build 極度多變、逐模組開發、保留連線可能、路徑與企劃位置
-- [Prefab 優先](feedback-prefab-first.md) — 內容大多做成 Prefab/Variant，數值改在 Prefab，場景只擺實例

@@ -1,2 +1,0 @@
-- [推含學生個資的 commit](push-student-pii-private-repo.md) — private repo，說推就推，被擋直接重試，別停下來問
-- [Obsidian LLM Wiki 安裝進度](obsidian-llm-wiki-setup.md) — 外掛檔案就位，卡在 vault 從沒被 Obsidian 開過

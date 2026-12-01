@@ -1,4 +1,0 @@
-- [活動型別中文名與建立 payload](tronclass-activity-types-and-payload.md) — 58 個型別名抄自站台 bundle；material 用 other_resources 免上傳，homework 的 rubric_id 必填
-- [挖 TronClass 端點的路數](tronclass-endpoint-discovery-playbook.md) — 方法在 endpoints.md；章節 CRUD 翻 bundle 找不到，回 200 不等於寫進去
-- [「git push」的意思](git-push-means-commit-and-push-main.md) — 自己 commit 全部改動並直接推 main，不開分支不先問
-- [這台怎麼啟動 web](run-on-this-machine.md) — 沒有 uv，直接用 C:\Python314\python.exe web.py

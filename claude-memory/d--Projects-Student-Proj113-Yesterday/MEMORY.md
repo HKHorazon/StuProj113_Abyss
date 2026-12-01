@@ -1,1 +1,0 @@
-﻿- [Git LFS for large files](git-lfs-large-files.md) — binaries must go through LFS

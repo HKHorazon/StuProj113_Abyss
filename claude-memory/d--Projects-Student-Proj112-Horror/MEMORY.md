@@ -1,2 +1,0 @@
-- [Reply in Chinese](reply-in-chinese.md) — 回覆一律用繁體中文
-- [音效庫位置](sfx-library.md) — 找音效去 D:\Projects_Unity\GAssets\My project

@@ -1,7 +1,0 @@
-- [Background video handling](background-video-handling.md) — VP8 transcode + CameraFarPlane + runInBackground; H.264 transcode freezes via WMF
-- [驗證要做但不用截圖](verify-without-screenshots.md) — 跑 FlowTour 確認無 error 即可,不再產出 PNG
-- [Unity 不會自動 refresh](unity-editor-refresh.md) — 改完檔案要用 unity-skills 跑 asset_refresh / scene_load,否則使用者「沒看到有改」
-- [UnitySkills server 版本差異](unity-skills-server-quirks.md) — 2.0.8 沒有 /events 等新端點,中文選單路徑要 ascii-escaped
-- [FlowTour 跑的時候不要碰](flowtour-needs-hands-off.md) — 人為操作會產生假 FAIL,先重跑再判斷
-- [等美術素材再改畫面/影片](waiting-on-art-assets.md) — Build/Windows 的 exe 刻意落後 source,不用一直提醒重 build
-- [heredoc 會吃掉反斜線](bash-heredoc-eats-backslashes.md) — 寫 C# \n / YAML \uXXXX 前先用 chr(92) 或 Write 工具

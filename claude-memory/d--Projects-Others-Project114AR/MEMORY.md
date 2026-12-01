@@ -1,1 +1,0 @@
-- [期中報告書填寫進度](midterm-report-progress.md) — output/期中報告書.docx 已填完（甘特圖除外）；老師張仕明、地點教室等已確認內容
