@@ -35,6 +35,7 @@ public class FirstPersonController : MonoBehaviour
     public bool IsSprinting { get; private set; }
     public bool IsPanting => !IsSprinting && Stamina < maxStamina * pantingRatio;
     public float Stamina { get; private set; }
+    public bool MoveLocked;  // 舉著聲波計時不能移動，可以轉視角
 
     CharacterController cc;
     float pitch;
@@ -47,6 +48,9 @@ public class FirstPersonController : MonoBehaviour
         if (!cameraPivot) cameraPivot = GetComponentInChildren<Camera>().transform;
         Stamina = maxStamina;
     }
+
+    // 別的腳本（櫃子動畫）停用期間動過攝影機，重新啟用時從攝影機現況接手，視角才不會跳
+    void OnEnable() => pitch = Mathf.DeltaAngle(0f, cameraPivot.localEulerAngles.x);
 
     void Start() => SetCursorLocked(true);
 
@@ -81,7 +85,7 @@ public class FirstPersonController : MonoBehaviour
         Vector2 input = new Vector2(
             (kb.dKey.isPressed ? 1 : 0) - (kb.aKey.isPressed ? 1 : 0),
             (kb.wKey.isPressed ? 1 : 0) - (kb.sKey.isPressed ? 1 : 0));
-        input = Vector2.ClampMagnitude(input, 1f);
+        input = MoveLocked ? Vector2.zero : Vector2.ClampMagnitude(input, 1f);
 
         // 衝刺與體力：用光後要回到 sprintResumeRatio 才能再衝，避免一頓一頓
         if (Stamina <= 0f) exhausted = true;
